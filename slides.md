@@ -1,0 +1,1704 @@
+
+---
+theme: seriph
+title: Introduction to Data Analysis with Python
+---
+
+<div class="h-full flex flex-col justify-center items-center text-center">
+
+  # Introduction to Data Analysis with Python
+
+  ### A Slide Presentation by Shotonwa Victor
+
+</div>
+
+
+---
+
+# Our Session at a Glance
+
+
+<div class="agenda-grid">
+
+  <a href="/4" class="agenda-item">
+    <span class="number">01</span>
+    <span>Data Analytics Foundation</span>
+  </a>
+
+  <a href="/8" class="agenda-item">
+    <span class="number">02</span>
+    <span>Python Installation</span>
+  </a>
+
+  <a href="/12" class="agenda-item">
+    <span class="number">03</span>
+    <span>Introduction to Python</span>
+  </a>
+
+  <a href="/14" class="agenda-item">
+    <span class="number">04</span>
+    <span>Python Variables</span>
+  </a>
+
+  <a href="/17" class="agenda-item">
+    <span class="number">05</span>
+    <span>Python Data types</span>
+  </a>
+
+  <a href="/21" class="agenda-item">
+    <span class="number">06</span>
+    <span>Python Operators</span>
+  </a>
+
+</div>
+
+
+<style>
+.slidev-page {
+  background: #de8d37 !important;
+  color: #38A9E8 !important;
+}
+
+h1 {
+  color: #38A9E8 !important;
+  font-size: 34px !important;
+  margin-bottom: 25px !important;
+}
+
+.agenda-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 18px;
+}
+
+
+.agenda-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid #38A9E8;
+  border-radius: 8px;
+  color: #38A9E8;
+  font-size: 15px;
+  background: rgba(255,255,255,0.04);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a.agenda-item:hover {
+  background: #147DC1;
+  color: #FFFFFF;
+}
+
+
+.number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: #147DC1;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+</style>
+
+
+
+---
+
+# Data, Information and Insight
+
+<div class="concept-grid">
+
+  <div class="concept-card">
+    <h2>01. DATA</h2>
+    <h3>Raw Facts</h3>
+    <p>
+      Unorganised numbers, text and dates with no context yet.
+    </p>
+    <p class="example">
+      <strong>Example:</strong><br>
+      45000 · Ikeja · 12/06/2026 · Rice 50kg
+    </p>
+  </div>
+
+  <div class="concept-card">
+    <h2>02. INFORMATION</h2>
+    <h3>Organised Data</h3>
+    <p>
+      Data that has been summarised and given context.
+    </p>
+    <p class="example">
+      <strong>Example:</strong><br>
+      Ikeja sold ₦2.1m of rice in June, 15% more than May.
+    </p>
+  </div>
+
+  <div class="concept-card">
+    <h2>03. INSIGHT</h2>
+    <h3>Action</h3>
+    <p>
+      What the information tells us to do next.
+    </p>
+    <p class="example">
+      <strong>Example:</strong><br>
+      Restock Ikeja a week earlier before month-end demand.
+    </p>
+  </div>
+
+</div>
+
+<style>
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.concept-card {
+  border: 1px solid #38A9E8;
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 300px;
+  background: rgba(255,255,255,0.05);
+}
+
+.concept-card h2 {
+  color: #38A9E8;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.concept-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.concept-card p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.concept-card .example {
+  background: #147DC1;
+  color: #FFFFFF;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 15px;
+}
+</style>
+
+
+---
+
+<div class="analytics-definition">
+
+  <h1>What is Data Analytics?</h1>
+
+  <div class="definition-box">
+    Data analytics is examining data to find useful information, draw conclusions and support better decisions.
+  </div>
+
+  <div class="statement-box">
+    It turns "I think" into "the numbers show".
+  </div>
+
+</div>
+
+<style>
+.analytics-definition {
+  background: #147DC1;
+  color: #FFFFFF;
+  min-height: 100%;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.analytics-definition h1 {
+  color: #FFFFFF !important;
+  font-size: 40px !important;
+  font-weight: 800 !important;
+  margin-bottom: 30px !important;
+}
+
+.definition-box {
+  background: #FFFFFF;
+  color: #147DC1;
+  padding: 25px;
+  border-radius: 12px;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.statement-box {
+  background: #0D5D91;
+  color: #FFFFFF;
+  padding: 22px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 800;
+}
+</style>
+
+
+---
+
+# The Data Analytics Process
+
+<div class="process-grid">
+
+  <div class="process-card">
+  <h2>01. ASK</h2>
+  <p><strong>Define the question you need to answer.</strong></p>
+  </div>
+
+  <div class="process-card">
+    <h2>02. COLLECT</h2>
+    <p>Gather the data you need from its sources.</p>
+  </div>
+
+  <div class="process-card">
+    <h2>03. CLEAN</h2>
+    <p>Fix errors, gaps and duplicates.</p>
+  </div>
+
+  <div class="process-card">
+    <h2>04. ANALYSE</h2>
+    <p>Calculate, compare and find patterns.</p>
+  </div>
+
+  <div class="process-card">
+    <h2>05. VISUALIZE</h2>
+    <p>Show results in charts and dashboards.</p>
+  </div>
+
+  <div class="process-card">
+    <h2>06. ACT</h2>
+    <p>Share the insight and make the decision.</p>
+  </div>
+
+</div>
+
+<style>
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.process-card {
+  background: #147DC1;
+  color: #FFFFFF;
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 160px;
+}
+
+.process-card h2 {
+  color: #FFFFFF;
+  font-size: 19px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.process-card p {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+</style>
+
+
+---
+
+# Four Questions Data Analytics Can Answer
+
+<div class="questions-grid">
+
+  <div class="question-card">
+    <h2>01. DESCRIPTIVE</h2>
+    <h3>What happened?</h3>
+    <p>Total sales last month, by branch.</p>
+  </div>
+
+  <div class="question-card">
+    <h2>02. DIAGNOSTIC</h2>
+    <h3>Why did it happen?</h3>
+    <p>Sales fell in Yaba because a top product ran out of stock.</p>
+  </div>
+
+  <div class="question-card">
+    <h2>03. PREDICTIVE</h2>
+    <h3>What is likely to happen?</h3>
+    <p>What will sales look like next month based on previous trends?</p>
+  </div>
+
+  <div class="question-card">
+    <h2>04. PRESCRIPTIVE</h2>
+    <h3>What should we do?</h3>
+    <p>What actions can the business take to increase sales next month?</p>
+  </div>
+
+</div>
+
+<style>
+.questions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.question-card {
+  background: #147DC1;
+  color: #FFFFFF;
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 175px;
+}
+
+.question-card h2 {
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.question-card h3 {
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.question-card p {
+  color: #FFFFFF;
+  font-size: 15px;
+  line-height: 1.5;
+}
+</style>
+
+---
+
+<div class="h-full flex items-center justify-center">
+
+# Python Installation
+
+</div>
+
+
+---
+
+# Installing Python on macOS
+
+<div class="install-grid">
+
+  <div class="install-card">
+    <span>01</span>
+    <h3>Visit Python Website</h3>
+    <p>Go to <strong>python.org/downloads</strong>.</p>
+  </div>
+
+  <div class="install-card">
+    <span>02</span>
+    <h3>Download Python</h3>
+    <p>Click the download button for the latest stable macOS version.</p>
+  </div>
+
+  <div class="install-card">
+    <span>03</span>
+    <h3>Open the Installer</h3>
+    <p>Open the downloaded .pkg file and follow the installation instructions.</p>
+  </div>
+
+  <div class="install-card">
+    <span>04</span>
+    <h3>Complete Installation</h3>
+    <p>Follow the prompts until the installation is complete.</p>
+  </div>
+
+</div>
+
+<style>
+.install-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.install-card {
+  border: 1px solid #38A9E8;
+  border-radius: 10px;
+  padding: 15px;
+  background: rgba(255,255,255,0.05);
+}
+
+.install-card span {
+  color: #38A9E8;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.install-card h3 {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.install-card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.install-card code {
+  display: inline-block;
+  background: #147DC1;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 5px;
+}
+
+</style>
+
+
+---
+
+# Python Execution Process
+
+<div class="execution-section">
+
+  <h2>01. How Python Code Executes</h2>
+
+  <div class="execution-flow">
+    <div class="execution-box">Write Python Code</div>
+    <span>↓</span>
+    <div class="execution-box">Python Interpreter</div>
+    <span>↓</span>
+    <div class="execution-box">Execute Instructions</div>
+    <span>↓</span>
+    <div class="execution-box">Display Output</div>
+  </div>
+  <div class="execution-note">
+  <strong>What is a Python Interpreter?</strong><br>
+  An interpreter is a program that reads and executes Python code, allowing the computer to carry out the instructions written by the programmer.
+  </div>
+
+</div>
+
+<style>
+.execution-section {
+  margin-top: 60px;
+}
+
+.execution-section h2 {
+  color: #38A9E8;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.execution-flow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.execution-box {
+  background: #147DC1;
+  color: white;
+  padding: 20px 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  flex: 1;
+}
+
+.execution-flow span {
+  color: #38A9E8;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.execution-note {
+  font-size: 16px;
+  margin-top: 30px;
+  text-align: center;
+  line-height: 1.6;
+}
+</style>
+
+
+---
+
+# Where Can We Write and Run Python?
+
+<div class="environment-grid">
+
+  <div class="environment-card">
+    <h3>Google Colab</h3>
+    <div>Online Python environment that runs in a browser. No installation required.</div>
+  </div>
+
+  <div class="environment-card">
+    <h3>Jupyter Notebook</h3>
+    <div>Interactive environment for writing code, running it in cells and documenting analysis.</div>
+  </div>
+
+  <div class="environment-card">
+    <h3>Python IDLE</h3>
+    <div>Simple development environment installed with Python. Useful for beginners.</div>
+  </div>
+
+  <div class="environment-card">
+    <h3>Visual Studio Code</h3>
+    <div>Code editor with Python extensions for writing, running and debugging programs.</div>
+  </div>
+
+  <div class="environment-card">
+    <h3>PyCharm</h3>
+    <div>A dedicated environment for Python application development.</div>
+  </div>
+
+  <div class="environment-card">
+    <h3>Online Python Compilers</h3>
+    <div>Websites that allow you to write and execute Python code without local setup.</div>
+  </div>
+
+</div>
+
+<style>
+.environment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.environment-card {
+  border: 1px solid #38A9E8;
+  border-radius: 10px;
+  padding: 18px;
+  min-height: 145px;
+  background: rgba(255,255,255,0.05);
+}
+
+.environment-card h3 {
+  color: #38A9E8;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.environment-card div {
+  font-size: 14px;
+  line-height: 1.5;
+}
+</style>
+
+
+---
+
+<div class="h-full flex items-center justify-center">
+
+# Introduction to Python
+
+</div>
+
+
+---
+
+# Introduction to Python
+
+<div class="python-grid">
+
+  <div class="python-card">
+    <h2>01. Definition of Python</h2>
+    <p>Python is a high-level, general-purpose programming language known for its simple and readable syntax.</p>
+  </div>
+
+  <div class="python-card">
+    <h2>02. Features of Python</h2>
+    <ul>
+      <li>Easy to learn and read</li>
+      <li>Interpreted language</li>
+      <li>Open-source and free</li>
+      <li>Cross-platform</li>
+      <li>Large library ecosystem</li>
+    </ul>
+  </div>
+
+  <div class="python-card">
+    <h2>03. Applications of Python</h2>
+    <ul>
+      <li>Web development</li>
+      <li>Data analysis</li>
+      <li>Machine learning</li>
+      <li>Automation</li>
+      <li>Scientific computing</li>
+    </ul>
+  </div>
+
+  <div class="python-card">
+    <h2>04. Why Python for AI?</h2>
+    <ul>
+      <li>Powerful AI libraries</li>
+      <li>Easy to experiment with</li>
+      <li>Strong community support</li>
+      <li>Useful for machine learning and deep learning</li>
+    </ul>
+  </div>
+
+</div>
+
+<style>
+.python-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.python-card {
+  border: 1px solid #38A9E8;
+  border-radius: 10px;
+  padding: 16px;
+  background: rgba(255,255,255,0.05);
+}
+
+.python-card h2 {
+  color: #38A9E8;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.python-card p,
+.python-card li {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.python-card ul {
+  padding-left: 20px;
+}
+</style>
+
+---
+
+<div class="h-full flex items-center justify-center">
+
+# Python Variables
+
+</div>
+
+
+---
+
+# Python Variables
+
+<div class="variable-grid">
+
+  <div class="variable-card">
+    <h3>01. Variable Meaning</h3>
+    <p>A variable is a named reference used to store and access a value in a program.</p>
+  </div>
+
+  <div class="variable-card">
+    <h3>02. Creating a Variable</h3>
+    <p>A variable is created by assigning a value to a name.</p>
+    <div class="code-example">name = "Victor"</div>
+    <div class="code-example">age = 15</div>
+  </div>
+
+  <div class="variable-card">
+    <h3>03. Variable Assignment</h3>
+    <p>The equals sign (=) assigns a value to a variable.</p>
+    <div class="code-example">score = 90</div>
+  </div>
+
+  <div class="variable-card">
+    <h3>04. Naming Rules</h3>
+    <ul>
+      <li>Start with a letter or underscore.</li>
+      <li>Cannot start with a number.</li>
+      <li>No spaces allowed.</li>
+      <li>Case-sensitive.</li>
+      <li>Cannot use Python keywords.</li>
+    </ul>
+  </div>
+
+  <div class="variable-card">
+    <h3>05. Changing a Variable</h3>
+    <p>A variable's value can be changed.</p>
+    <div class="code-example">age = 20</div>
+    <div class="code-example">age = 21</div>
+  </div>
+
+  <div class="variable-card">
+    <h3>06. Multiple Assignment</h3>
+    <p>Assign values to multiple variables at once.</p>
+    <div class="code-example">x, y, z = 10, 20, 30</div>
+  </div>
+
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+h1 {
+  color: white\\\ !important;
+  font-size: 25px !important;
+  margin-bottom: 10px !important;
+}
+
+.variable-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 90%;
+  max-width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.variable-card {
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid #38A9E8;
+  border-radius: 7px;
+  padding: 9px;
+  background: rgba(255,255,255,0.12);
+  font-size: 10px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.variable-card h3 {
+  font-size: 11px;
+  line-height: 1.3;
+  margin: 0 0 6px;
+  color: #38A9E8;;
+}
+
+.variable-card p {
+  margin: 5px 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.variable-card ul {
+  padding-left: 14px;
+  margin: 5px 0;
+}
+
+.variable-card li {
+  margin-bottom: 4px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.code-example {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: #0D5D91;
+  color: white;
+  padding: 3px 5px;
+  margin: 4px 0;
+  border-radius: 3px;
+  font-family: monospace;
+  font-size: 9px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+</style>
+
+
+---
+
+# Correct and Incorrect Variable Naming
+
+<div class="naming-table">
+
+  <table>
+    <thead>
+      <tr>
+        <th>Incorrect Naming</th>
+        <th>Correct Naming</th>
+        <th>Reason</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>2name</td>
+        <td>name2</td>
+        <td>Cannot start with a number</td>
+      </tr>
+      <tr>
+        <td>first name</td>
+        <td>first_name</td>
+        <td>No spaces allowed</td>
+      </tr>
+      <tr>
+        <td>my-name</td>
+        <td>my_name</td>
+        <td>Hyphens are not allowed</td>
+      </tr>
+      <tr>
+        <td>class</td>
+        <td>class_name</td>
+        <td>class is a Python keyword</td>
+      </tr>
+      <tr>
+        <td>user@name</td>
+        <td>user_name</td>
+        <td>Special characters are not allowed</td>
+      </tr>
+      <tr>
+        <td>first name</td>
+        <td>firstName</td>
+        <td>Use a valid naming style</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<div class="naming-note">
+  <strong>Remember:</strong> Python variable names can contain letters, numbers and underscores, but cannot begin with a number.
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+h1 {
+  color: #147DC1 !important;
+  font-size: 27px !important;
+  margin-bottom: 25px !important;
+}
+
+.naming-table {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.naming-table table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 13px;
+}
+
+.naming-table th {
+  background: #0D5D91;
+  color: #000;
+  padding: 12px 8px;
+  text-align: left;
+}
+
+.naming-table td {
+  border: 1px solid #38A9E8;
+  padding: 11px 8px;
+  color: 000;
+  overflow-wrap: anywhere;
+}
+
+.naming-table tr:nth-child(even) {
+  background: rgba(255,255,255,0.12);
+}
+
+.naming-note {
+  width: 90%;
+  box-sizing: border-box;
+  margin: 22px auto 0;
+  padding: 12px;
+  background: #0D5D91;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+</style>
+
+---
+
+<div class="h-full flex items-center justify-center">
+
+# Python Data Types
+
+</div>
+
+
+---
+
+# Python Data Types
+
+<div class="data-type-intro">
+  <strong>What is a Data Type?</strong>
+  <p>A data type defines the kind of value a variable stores. It tells Python what type of data it is working with.</p>
+</div>
+
+<div class="data-type-table">
+  <table>
+    <thead>
+      <tr>
+        <th>Data Type</th>
+        <th>Description</th>
+        <th>Example</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>int</strong></td>
+        <td>Whole numbers without decimal points.</td>
+        <td>25, -10, 100</td>
+      </tr>
+      <tr>
+        <td><strong>float</strong></td>
+        <td>Numbers with decimal points.</td>
+        <td>3.14, 5.5, 10.0</td>
+      </tr>
+      <tr>
+        <td><strong>str</strong></td>
+        <td>Text enclosed in quotes.</td>
+        <td>"Victor", "Python"</td>
+      </tr>
+      <tr>
+        <td><strong>bool</strong></td>
+        <td>Represents either True or False.</td>
+        <td>True, False</td>
+      </tr>
+      <tr>
+        <td><strong>list</strong></td>
+        <td>An ordered collection that can be changed.</td>
+        <td>[10, 20, 30]</td>
+      </tr>
+      <tr>
+        <td><strong>tuple</strong></td>
+        <td>An ordered collection that cannot be changed.</td>
+        <td>(10, 20, 30)</td>
+      </tr>
+      <tr>
+        <td><strong>dict</strong></td>
+        <td>Stores data in key-value pairs.</td>
+        <td>{"name": "Victor"}</td>
+      </tr>
+      <tr>
+        <td><strong>set</strong></td>
+        <td>An unordered collection of unique values.</td>
+        <td>{10, 20, 30}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+h1 {
+  color: #0D5D91 !important;
+  font-size: 30px !important;
+  margin-bottom: 12px !important;
+}
+
+.data-type-intro {
+  background: #0D5D91;
+  padding: 9px 13px;
+  border-radius: 7px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.data-type-intro p {
+  margin: 4px 0 0;
+}
+
+.data-type-table {
+  width: 100%;
+}
+
+.data-type-table table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 11px;
+}
+
+.data-type-table th {
+  background: #0D5D91;
+  padding: 7px;
+  text-align: left;
+}
+
+.data-type-table td {
+  border: 1px solid #38A9E8;
+  padding: 5px 7px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.data-type-table th:first-child,
+.data-type-table td:first-child {
+  width: 19%;
+}
+
+.data-type-table th:nth-child(2),
+.data-type-table td:nth-child(2) {
+  width: 53%;
+}
+
+.data-type-table th:last-child,
+.data-type-table td:last-child {
+  width: 28%;
+}
+
+.data-type-table tr:nth-child(even) {
+  background: rgba(255,255,255,0.10);
+}
+</style>
+
+
+---
+
+<div class="type-page">
+
+<h1>Type Checking in Python</h1>
+
+<div class="type-intro">
+<h2>What is Type Checking?</h2>
+<p>Type checking is the process of identifying or verifying the data type of a value in Python.</p>
+</div>
+
+<div class="type-grid">
+
+<div class="type-card">
+<h2>01. Using type()</h2>
+<p>The type() function identifies the data type of a value.</p>
+<div class="type-code">
+<div>age = 25</div>
+<div>print(type(age))</div>
+<div class="type-output">Output: &lt;class 'int'&gt;</div>
+</div>
+</div>
+
+<div class="type-card">
+<h2>02. Using isinstance()</h2>
+<p>The isinstance() function checks whether a value belongs to a specified data type.</p>
+<div class="type-code">
+<div>age = 25</div>
+<div>print(isinstance(age, int))</div>
+<div class="type-output">Output: True</div>
+</div>
+</div>
+
+</div>
+
+<div class="type-example">
+<h2>More Examples</h2>
+<div class="type-code">
+<div>print(type("Victor")) &nbsp; # str</div>
+<div>print(type(3.14)) &nbsp; # float</div>
+<div>print(type(True)) &nbsp; # bool</div>
+<div>print(isinstance(3.14, float)) &nbsp; # True</div>
+<div>print(isinstance("Hello", int)) &nbsp; # False</div>
+</div>
+</div>
+
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+.type-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.type-page h1 {
+  color: #38A9E8;
+  font-size: 26px;
+  margin: 0 0 10px;
+}
+
+.type-intro,
+.type-card,
+.type-example {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 7px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.type-intro h2,
+.type-card h2,
+.type-example h2 {
+  color: #BDE7FF;
+  font-size: 15px;
+  margin: 0 0 5px;
+}
+
+.type-intro p,
+.type-card p {
+  font-size: 11px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+
+.type-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 9px;
+}
+
+.type-card {
+  min-width: 0;
+}
+
+.type-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 5px;
+  padding: 7px;
+  margin-top: 6px;
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.type-output {
+  color: #BDE7FF;
+  margin-top: 3px;
+}
+
+.type-example {
+  margin-top: 9px;
+}
+
+.type-example .type-code {
+  margin-top: 4px;
+}
+</style>
+
+
+---
+
+<div class="conversion-page">
+
+<h1>Type Conversion in Python</h1>
+
+<div class="conversion-intro">
+<h2>What is Type Conversion?</h2>
+<p>Type conversion is the process of changing a value from one data type to another.</p>
+</div>
+
+<div class="conversion-grid">
+
+<div class="conversion-card">
+<h2>01. Implicit Type Conversion</h2>
+<p>Python automatically converts one data type into another without the programmer specifying it.</p>
+
+<div class="conversion-code">
+<div>num1 = 5</div>
+<div>num2 = 2.0</div>
+<div>result = num1 + num2</div>
+<div>print(result)</div>
+<div class="conversion-output">Output: 7.0</div>
+<div class="conversion-output">Type: float</div>
+</div>
+</div>
+
+<div class="conversion-card">
+<h2>02. Explicit Type Conversion</h2>
+<p>The programmer manually converts a value from one data type to another using conversion functions.</p>
+
+<div class="conversion-code">
+<div>int("25")</div>
+<div class="conversion-output">Output: 25</div>
+<div>float("3.5")</div>
+<div class="conversion-output">Output: 3.5</div>
+<div>str(100)</div>
+<div class="conversion-output">Output: "100"</div>
+<div>bool(1)</div>
+<div class="conversion-output">Output: True</div>
+</div>
+</div>
+
+</div>
+
+<div class="conversion-functions">
+<h2>Common Type Conversion Functions</h2>
+<div class="conversion-list">
+<div><strong>int()</strong><span>Converts a value to an integer.</span></div>
+<div><strong>float()</strong><span>Converts a value to a decimal number.</span></div>
+<div><strong>str()</strong><span>Converts a value to a string.</span></div>
+<div><strong>bool()</strong><span>Converts a value to True or False.</span></div>
+</div>
+</div>
+
+</div>
+
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+.conversion-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.conversion-page h1 {
+  color: #147DC1;
+  font-size: 23px;
+  margin: 0 0 6px;
+}
+
+.conversion-intro,
+.conversion-card,
+.conversion-functions {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 5px 7px;
+  box-sizing: border-box;
+}
+
+.conversion-intro h2,
+.conversion-card h2,
+.conversion-functions h2 {
+  color: #BDE7FF;
+  font-size: 13px;
+  margin: 0 0 3px;
+}
+
+.conversion-intro p,
+.conversion-card p {
+  font-size: 10px;
+  line-height: 1.25;
+  margin: 2px 0;
+}
+
+.conversion-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin-top: 6px;
+}
+
+.conversion-card {
+  min-width: 0;
+}
+
+.conversion-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 4px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.conversion-output {
+  color: #BDE7FF;
+  margin-bottom: 2px;
+}
+
+.conversion-functions {
+  margin-top: 6px;
+}
+
+.conversion-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 8px;
+  font-size: 10px;
+}
+
+.conversion-list div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.conversion-list strong {
+  color: #BDE7FF;
+  font-family: monospace;
+}
+
+.conversion-list span {
+  line-height: 1.2;
+}
+</style>
+
+---
+
+<div class="h-full flex items-center justify-center">
+
+# Python Operators
+
+</div>
+
+
+---
+
+<div class="operator-page">
+
+<h1>Python Operators</h1>
+
+<div class="operator-intro">
+<h2>What are Python Operators?</h2>
+<p>Python operators are special symbols or keywords used to perform operations on values and variables.</p>
+</div>
+
+<div class="operator-list">
+<h2>Types of Python Operators</h2>
+
+<div class="operator-grid">
+<div class="operator-item"><span>01</span> Arithmetic Operators</div>
+<div class="operator-item"><span>02</span> Comparison Operators</div>
+<div class="operator-item"><span>03</span> Assignment Operators</div>
+<div class="operator-item"><span>04</span> Logical Operators</div>
+<div class="operator-item"><span>05</span> Bitwise Operators</div>
+<div class="operator-item"><span>06</span> Membership Operators</div>
+<div class="operator-item"><span>07</span> Identity Operators</div>
+</div>
+</div>
+
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+.operator-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.operator-page h1 {
+  color: #38A9E8;
+  font-size: 27px;
+  margin: 0 0 12px;
+}
+
+.operator-intro,
+.operator-list {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 7px;
+  padding: 10px;
+}
+
+.operator-intro h2,
+.operator-list h2 {
+  color: #BDE7FF;
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.operator-intro p {
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.operator-list {
+  margin-top: 12px;
+}
+
+.operator-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.operator-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(56,169,232,0.5);
+  border-radius: 5px;
+  padding: 9px;
+  font-size: 12px;
+}
+
+.operator-item span {
+  color: #BDE7FF;
+  font-weight: bold;
+  font-size: 11px;
+}
+</style>
+
+
+---
+
+<div class="operator-page">
+
+<h1>Types of Python Operators (1–4)</h1>
+
+<div class="operator-grid">
+
+<div class="operator-card">
+<h2>01. Arithmetic Operators</h2>
+<p>Used to perform mathematical calculations.</p>
+<div class="operator-code">
+<div>+ &nbsp; Addition &nbsp;&nbsp;&nbsp;&nbsp; 5 + 2 = 7</div>
+<div>- &nbsp; Subtraction &nbsp; 5 - 2 = 3</div>
+<div>* &nbsp; Multiplication &nbsp; 5 * 2 = 10</div>
+<div>/ &nbsp; Division &nbsp;&nbsp;&nbsp;&nbsp; 5 / 2 = 2.5</div>
+<div>// Floor Division &nbsp; 5 // 2 = 2</div>
+<div>% &nbsp; Modulus &nbsp;&nbsp;&nbsp;&nbsp; 5 % 2 = 1</div>
+<div>** Exponentiation &nbsp; 5 ** 2 = 25</div>
+</div>
+</div>
+
+<div class="operator-card">
+<h2>02. Comparison Operators</h2>
+<p>Used to compare two values. They return True or False.</p>
+<div class="operator-code">
+<div>== &nbsp; Equal to &nbsp;&nbsp;&nbsp;&nbsp; 5 == 5 → True</div>
+<div>!= &nbsp; Not equal &nbsp;&nbsp; 5 != 2 → True</div>
+<div>&gt; &nbsp;&nbsp; Greater than &nbsp; 5 &gt; 2 → True</div>
+<div>&lt; &nbsp;&nbsp; Less than &nbsp;&nbsp;&nbsp; 5 &lt; 2 → False</div>
+<div>&gt;= Greater/equal &nbsp; 5 &gt;= 5 → True</div>
+<div>&lt;= Less/equal &nbsp;&nbsp;&nbsp; 2 &lt;= 5 → True</div>
+</div>
+</div>
+
+<div class="operator-card">
+<h2>03. Assignment Operators</h2>
+<p>Used to assign or update values in variables.</p>
+<div class="operator-code">
+<div>= &nbsp;&nbsp; x = 5 &nbsp;&nbsp;&nbsp; Assign 5 to x</div>
+<div>+= &nbsp; x += 2 &nbsp; Same as x = x + 2</div>
+<div>-= &nbsp; x -= 2 &nbsp; Same as x = x - 2</div>
+<div>*= &nbsp; x *= 2 &nbsp; Same as x = x * 2</div>
+<div>/= &nbsp; x /= 2 &nbsp; Same as x = x / 2</div>
+<div>//= x //= 2 &nbsp; Floor division assignment</div>
+<div>%= &nbsp; x %= 2 &nbsp; Modulus assignment</div>
+<div>**= x **= 2 &nbsp; Exponent assignment</div>
+</div>
+</div>
+
+<div class="operator-card">
+<h2>04. Logical Operators</h2>
+<p>Used to combine or reverse conditions.</p>
+<div class="operator-code">
+<div><strong>and</strong> &nbsp; Both conditions must be True</div>
+<div>True and True → True</div>
+<div><strong>or</strong> &nbsp;&nbsp; At least one must be True</div>
+<div>True or False → True</div>
+<div><strong>not</strong> &nbsp; Reverses the result</div>
+<div>not True → False</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+.operator-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.operator-page h1 {
+  color: #147DC1 ;
+  font-size: 23px;
+  margin: 0 0 7px;
+}
+
+.operator-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.operator-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.operator-card h2 {
+  color: #BDE7FF;
+  font-size: 13px;
+  margin: 0 0 4px;
+}
+
+.operator-card p {
+  font-size: 10px;
+  line-height: 1.3;
+  margin: 2px 0 5px;
+}
+
+.operator-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 6px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+</style>
+
+
+---
+
+<div class="operator-page">
+
+<h1>Types of Python Operators (5–7)</h1>
+
+<div class="operator-grid">
+
+<div class="operator-card">
+<h2>05. Bitwise Operators</h2>
+<p>Used to perform operations on the binary (bit) representation of integers.</p>
+<div class="operator-code">
+<div>&amp; &nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5 &amp; 3 = 1</div>
+<div>| &nbsp; OR &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5 | 3 = 7</div>
+<div>^ &nbsp; XOR &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5 ^ 3 = 6</div>
+<div>~ &nbsp; NOT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ~5 = -6</div>
+<div>&lt;&lt; Left shift &nbsp; 5 &lt;&lt; 1 = 10</div>
+<div>&gt;&gt; Right shift  5 &gt;&gt; 1 = 2</div>
+</div>
+</div>
+
+<div class="operator-card">
+<h2>06. Membership Operators</h2>
+<p>Used to check whether a value exists in a sequence or collection.</p>
+<div class="operator-code">
+<div><strong>in</strong> &nbsp;&nbsp;&nbsp; Checks if a value exists.</div>
+<div><strong>not in</strong> Checks if a value does not exist.</div>
+<br>
+<div>"a" in "apple"</div>
+<div class="operator-output">Output: True</div>
+<br>
+<div>"z" not in "apple"</div>
+<div class="operator-output">Output: True</div>
+</div>
+</div>
+
+<div class="operator-card">
+<h2>07. Identity Operators</h2>
+<p>Used to check whether two variables refer to the same object in memory.</p>
+<div class="operator-code">
+<div><strong>is</strong> &nbsp;&nbsp;&nbsp;&nbsp; Checks if objects are the same.</div>
+<div><strong>is not</strong> Checks if objects are different.</div>
+<div>x = [1, 2]</div>
+<div>y = x</div>
+<div>print(x is y)</div>
+<div class="operator-output">Output: True</div>
+<div>print(x is not y)</div>
+<div class="operator-output">Output: False</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+.operator-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.operator-page h1 {
+  color: #147DC1;
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+.operator-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.operator-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 8px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.operator-card h2 {
+  color: #BDE7FF;
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.operator-card p {
+  font-size: 11px;
+  line-height: 1.4;
+  margin: 3px 0 6px;
+}
+
+.operator-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 7px;
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.operator-output {
+  color: #BDE7FF;
+}
+</style>
+
+
