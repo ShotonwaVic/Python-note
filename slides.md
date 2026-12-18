@@ -2010,4 +2010,843 @@ h1 {
 </style>
 
 
+---
+
+<div class="h-full flex items-center justify-center">
+
+# Strings and String Methods
+
+</div>
+
+
+---
+
+<div class="string-page">
+<h1>Python Strings</h1>
+<p class="string-subtitle">Understanding, creating and accessing characters in strings.</p>
+
+<div class="string-grid">
+
+<div class="string-card">
+<h2>01. What is a String?</h2>
+<p>A string is a sequence of characters enclosed in single, double or triple quotes.</p>
+<div class="string-code">
+<div>name = "Victor"</div>
+<div>language = 'Python'</div>
+<div>message = """Hello World"""</div>
+</div>
+</div>
+
+<div class="string-card">
+<h2>02. Creating a String</h2>
+<p>Strings are created by assigning text to a variable using quotes.</p>
+<div class="string-code">
+<div>first_name = "Victor"</div>
+<div>last_name = "Shotonwa"</div>
+<div>print(first_name)</div>
+<div>print(last_name)</div>
+</div>
+<div class="string-output">
+<strong>Output:</strong>
+<div>Victor</div>
+<div>Shotonwa</div>
+</div>
+</div>
+
+<div class="string-card">
+<h2>03. String Slicing</h2>
+<p>String slicing extracts part of a string using index positions.</p>
+<div class="string-code">
+<div>word = "PYTHON"</div>
+<div>print(word[0:3])</div>
+<div>print(word[2:5])</div>
+<div>print(word[:4])</div>
+<div>print(word[2:])</div>
+</div>
+<div class="string-output">
+<strong>Output:</strong>
+<div>PYT</div>
+<div>THO</div>
+<div>PYTH</div>
+<div>THON</div>
+</div>
+</div>
+
+<div class="string-card">
+<h2>04. Accessing String Elements</h2>
+<p>Use index numbers to access individual characters. Positive indexing starts at 0; negative indexing starts at -1.</p>
+<div class="string-code">
+<div>word = "PYTHON"</div>
+<div>print(word[0])</div>
+<div>print(word[3])</div>
+<div>print(word[-1])</div>
+<div>print(word[-2])</div>
+</div>
+<div class="string-output">
+<strong>Output:</strong>
+<div>P</div>
+<div>H</div>
+<div>N</div>
+<div>O</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.string-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.string-page h1 {
+  color: #147DC1 ;
+  font-size: 25px;
+  margin: 0 0 3px;
+}
+.string-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.string-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.string-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.string-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.string-card p {
+  font-size: 9px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+.string-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.string-output {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 9px;
+  line-height: 1.5;
+}
+.string-output strong {
+  color: #BDE7FF;
+}
+</style>
+
+
+---
+
+<div class="format-page">
+<h1>Python String Formatting Methods</h1>
+<p class="format-subtitle">Learn how to insert variables and values into strings.</p>
+
+<div class="format-grid">
+
+<div class="format-card">
+<h2>01. f-string Formatting</h2>
+<p>Use an <strong>f</strong> before the quotation mark and curly braces to insert variables.</p>
+<div class="format-code">
+<div>name = "Victor"</div>
+<div>age = 25</div>
+<div>print(f"My name is {name}")</div>
+<div>print(f"I am {age} years old")</div>
+</div>
+<div class="format-output">
+<strong>Output:</strong>
+<div>My name is Victor</div>
+<div>I am 25 years old</div>
+</div>
+</div>
+
+<div class="format-card">
+<h2>02. format() Method</h2>
+<p>Use curly braces as placeholders and the <strong>format()</strong> method to insert values.</p>
+<div class="format-code">
+<div>name = "Victor"</div>
+<div>age = 25</div>
+<div>print("My name is {}".format(name))</div>
+<div>print("I am {} years old".format(age))</div>
+</div>
+<div class="format-output">
+<strong>Output:</strong>
+<div>My name is Victor</div>
+<div>I am 25 years old</div>
+</div>
+</div>
+
+<div class="format-card format-wide">
+<h2>03. % Formatting</h2>
+<p>Use placeholders such as <strong>%s</strong> for strings and <strong>%d</strong> for integers.</p>
+<div class="format-code">
+<div>name = "Victor"</div>
+<div>age = 25</div>
+<div>print("My name is %s" % name)</div>
+<div>print("I am %d years old" % age)</div>
+</div>
+<div class="format-output">
+<strong>Output:</strong>
+<div>My name is Victor</div>
+<div>I am 25 years old</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.format-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.format-page h1 {
+  color: #147DC1;
+  font-size: 24px;
+  margin: 0 0 3px;
+}
+.format-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.format-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.format-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.format-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.format-card p {
+  font-size: 9px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+.format-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.format-output {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 9px;
+  line-height: 1.5;
+}
+.format-output strong {
+  color: #BDE7FF;
+}
+.format-wide {
+  grid-column: 1 / -1;
+}
+</style>
+
+
+---
+
+<div class="methods-page">
+<h1>Common Python String Methods</h1>
+<p class="methods-subtitle">String methods are built-in functions used to manipulate and examine strings.</p>
+
+<table class="methods-table">
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+<th>Example</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>upper()</td>
+<td>Converts all characters to uppercase.</td>
+<td>"python".upper()</td>
+<td>PYTHON</td>
+</tr>
+<tr>
+<td>lower()</td>
+<td>Converts all characters to lowercase.</td>
+<td>"PYTHON".lower()</td>
+<td>python</td>
+</tr>
+<tr>
+<td>title()</td>
+<td>Capitalizes the first letter of each word.</td>
+<td>"hello world".title()</td>
+<td>Hello World</td>
+</tr>
+<tr>
+<td>capitalize()</td>
+<td>Capitalizes the first character.</td>
+<td>"python language".capitalize()</td>
+<td>Python language</td>
+</tr>
+<tr>
+<td>strip()</td>
+<td>Removes leading and trailing spaces.</td>
+<td>" hello ".strip()</td>
+<td>hello</td>
+</tr>
+<tr>
+<td>replace()</td>
+<td>Replaces part of a string with another value.</td>
+<td>"I like Java".replace("Java", "Python")</td>
+<td>I like Python</td>
+</tr>
+<tr>
+<td>split()</td>
+<td>Splits a string into a list.</td>
+<td>"red,blue".split(",")</td>
+<td>['red', 'blue']</td>
+</tr>
+<tr>
+<td>join()</td>
+<td>Joins items into a string using a separator.</td>
+<td>"-".join(["A", "B"])</td>
+<td>A-B</td>
+</tr>
+<tr>
+<td>find()</td>
+<td>Returns the index of the first occurrence; -1 if not found.</td>
+<td>"python".find("t")</td>
+<td>2</td>
+</tr>
+<tr>
+<td>count()</td>
+<td>Counts how many times a value appears.</td>
+<td>"banana".count("a")</td>
+<td>3</td>
+</tr>
+<tr>
+<td>startswith()</td>
+<td>Checks if a string starts with a value.</td>
+<td>"Python".startswith("Py")</td>
+<td>True</td>
+</tr>
+<tr>
+<td>endswith()</td>
+<td>Checks if a string ends with a value.</td>
+<td>"Python".endswith("on")</td>
+<td>True</td>
+</tr>
+<tr>
+<td>isalpha()</td>
+<td>Checks if all characters are letters.</td>
+<td>"Python".isalpha()</td>
+<td>True</td>
+</tr>
+<tr>
+<td>isdigit()</td>
+<td>Checks if all characters are digits.</td>
+<td>"12345".isdigit()</td>
+<td>True</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.methods-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.methods-page h1 {
+  color: #147DC1;
+  font-size: 23px;
+  margin: 0 0 3px;
+}
+.methods-subtitle {
+  font-size: 9px;
+  margin: 0 0 7px;
+}
+.methods-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background: #0D5D91;
+  font-size: 8px;
+  line-height: 1.25;
+}
+.methods-table th {
+  background: #084B78;
+  color: #BDE7FF;
+  font-size: 9px;
+  text-align: left;
+}
+.methods-table th,
+.methods-table td {
+  border: 1px solid #38A9E8;
+  padding: 4px 5px;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+}
+.methods-table th:nth-child(1) {
+  width: 15%;
+}
+.methods-table th:nth-child(2) {
+  width: 31%;
+}
+.methods-table th:nth-child(3) {
+  width: 34%;
+}
+.methods-table th:nth-child(4) {
+  width: 20%;
+}
+.methods-table td:first-child {
+  color: #BDE7FF;
+  font-weight: bold;
+  font-family: monospace;
+}
+.methods-table td:nth-child(3),
+.methods-table td:nth-child(4) {
+  font-family: monospace;
+}
+</style>
+
+
+---
+
+<div class="concat-page">
+<h1>String Concatenation and Repetition</h1>
+<p class="concat-subtitle">Combining strings and repeating strings using Python operators.</p>
+
+<div class="concat-grid">
+
+<div class="concat-card">
+<h2>01. String Concatenation (+)</h2>
+<p>Concatenation means joining two or more strings together using the <strong>+</strong> operator.</p>
+<div class="concat-code">
+<div>first_name = "Victor"</div>
+<div>last_name = "Shotonwa"</div>
+<div>full_name = first_name + " " + last_name</div>
+<div>print(full_name)</div>
+</div>
+<div class="concat-output">
+<strong>Output:</strong>
+<div>Victor Shotonwa</div>
+</div>
+</div>
+
+<div class="concat-card">
+<h2>02. Concatenating Multiple Strings</h2>
+<p>You can combine several strings in one expression.</p>
+<div class="concat-code">
+<div>first = "Learn"</div>
+<div>second = "Python"</div>
+<div>third = "Today"</div>
+<div>print(first + " " + second + " " + third)</div>
+</div>
+<div class="concat-output">
+<strong>Output:</strong>
+<div>Learn Python Today</div>
+</div>
+</div>
+
+<div class="concat-card">
+<h2>03. String Repetition (*)</h2>
+<p>Repetition means repeating a string a specified number of times using the <strong>*</strong> operator.</p>
+<div class="concat-code">
+<div>word = "Python "</div>
+<div>print(word * 3)</div>
+</div>
+<div class="concat-output">
+<strong>Output:</strong>
+<div>Python Python Python</div>
+</div>
+</div>
+
+<div class="concat-card">
+<h2>04. Repeating Characters</h2>
+<p>You can repeat individual characters to create patterns or separators.</p>
+<div class="concat-code">
+<div>symbol = "*"</div>
+<div>print(symbol * 10)</div>
+<div>print("-" * 10)</div>
+</div>
+<div class="concat-output">
+<strong>Output:</strong>
+<div>**********</div>
+<div>----------</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.concat-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.concat-page h1 {
+  color: #147DC1;
+  font-size: 24px;
+  margin: 0 0 3px;
+}
+.concat-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.concat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.concat-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.concat-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.concat-card p {
+  font-size: 9px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+.concat-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.concat-output {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 9px;
+  line-height: 1.5;
+}
+.concat-output strong {
+  color: #BDE7FF;
+}
+</style>
+
+
+
+---
+
+<div class="number-page">
+<h1>More Examples & Number Formatting</h1>
+<p class="number-subtitle">Formatting strings, decimal places, percentages and large numbers in Python.</p>
+
+<div class="number-grid">
+
+<div class="number-card">
+<h2>01. Formatting Decimal Places</h2>
+<p>Use <strong>:.2f</strong> to display a number to 2 decimal places.</p>
+<div class="number-code">
+<div>price = 1250.5678</div>
+<div>print(f"Price: {price:.2f}")</div>
+</div>
+<div class="number-output">
+<strong>Output:</strong>
+<div>Price: 1250.57</div>
+</div>
+</div>
+
+<div class="number-card">
+<h2>02. Formatting with Commas</h2>
+<p>Use <strong>:,</strong> to add commas to large numbers.</p>
+<div class="number-code">
+<div>population = 2500000</div>
+<div>print(f"{population:,}")</div>
+</div>
+<div class="number-output">
+<strong>Output:</strong>
+<div>2,500,000</div>
+</div>
+</div>
+
+<div class="number-card">
+<h2>03. Percentage Formatting</h2>
+<p>Use <strong>:.1%</strong> to display a decimal as a percentage with one decimal place.</p>
+<div class="number-code">
+<div>rate = 0.8567</div>
+<div>print(f"{rate:.1%}")</div>
+</div>
+<div class="number-output">
+<strong>Output:</strong>
+<div>85.7%</div>
+</div>
+</div>
+
+<div class="number-card">
+<h2>04. Currency Formatting</h2>
+<p>Combine the currency symbol with comma and decimal formatting.</p>
+<div class="number-code">
+<div>amount = 1500000.5</div>
+<div>print(f"₦{amount:,.2f}")</div>
+</div>
+<div class="number-output">
+<strong>Output:</strong>
+<div>₦1,500,000.50</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.number-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.number-page h1 {
+  color: #147DC1;
+  font-size: 24px;
+  margin: 0 0 3px;
+}
+.number-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.number-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.number-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.number-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.number-card p {
+  font-size: 9px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+.number-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.number-output {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 9px;
+  line-height: 1.5;
+}
+.number-output strong {
+  color: #BDE7FF;
+}
+</style>
+
+
+---
+
+<div class="align-page">
+<h1>Width and Alignment Formatting</h1>
+<p class="align-subtitle">Control the spacing and position of values when displaying strings.</p>
+
+<div class="align-grid">
+
+<div class="align-card">
+<h2>01. Left Alignment (&lt;)</h2>
+<p>Positions the text to the left within the specified width.</p>
+<div class="align-code">
+<div>name = "Python"</div>
+<div>print(f"|{name:&lt;10}|")</div>
+</div>
+<div class="align-output">
+<strong>Output:</strong>
+<div>|Python    |</div>
+</div>
+</div>
+
+<div class="align-card">
+<h2>02. Right Alignment (&gt;)</h2>
+<p>Positions the text to the right within the specified width.</p>
+<div class="align-code">
+<div>name = "Python"</div>
+<div>print(f"|{name:&gt;10}|")</div>
+</div>
+<div class="align-output">
+<strong>Output:</strong>
+<div>|    Python|</div>
+</div>
+</div>
+
+<div class="align-card">
+<h2>03. Centre Alignment (^)</h2>
+<p>Positions the text in the centre within the specified width.</p>
+<div class="align-code">
+<div>name = "Python"</div>
+<div>print(f"|{name:^10}|")</div>
+</div>
+<div class="align-output">
+<strong>Output:</strong>
+<div>|  Python  |</div>
+</div>
+</div>
+
+<div class="align-card">
+<h2>04. Custom Fill Character</h2>
+<p>Use a character before the alignment symbol to fill empty spaces.</p>
+<div class="align-code">
+<div>name = "Python"</div>
+<div>print(f"{name:*^12}")</div>
+</div>
+<div class="align-output">
+<strong>Output:</strong>
+<div>***Python***</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.align-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.align-page h1 {
+  color: #147DC1;
+  font-size: 24px;
+  margin: 0 0 3px;
+}
+.align-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.align-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.align-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.align-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.align-card p {
+  font-size: 9px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+.align-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.align-output {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 9px;
+  line-height: 1.5;
+  font-family: monospace;
+}
+.align-output strong {
+  color: #BDE7FF;
+  font-family: sans-serif;
+}
+</style>
+
+
+
+
+
 
