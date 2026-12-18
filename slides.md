@@ -47,8 +47,20 @@ title: Introduction to Data Analysis with Python
 
   <a href="/21" class="agenda-item">
     <span class="number">06</span>
+    <span>Exercise</span>
+  </a>
+
+  <a href="/22" class="agenda-item">
+    <span class="number">07</span>
     <span>Python Operators</span>
   </a>
+
+  <a href="/26" class="agenda-item">
+    <span class="number">08</span>
+    <span>Input and Output Statements</span>
+  </a>
+
+  
 
 </div>
 
@@ -969,7 +981,7 @@ h1 {
     </thead>
     <tbody>
       <tr>
-        <td><strong>int</strong></td>
+        <td><strong>integers</strong></td>
         <td>Whole numbers without decimal points.</td>
         <td>25, -10, 100</td>
       </tr>
@@ -979,12 +991,12 @@ h1 {
         <td>3.14, 5.5, 10.0</td>
       </tr>
       <tr>
-        <td><strong>str</strong></td>
+        <td><strong>string</strong></td>
         <td>Text enclosed in quotes.</td>
         <td>"Victor", "Python"</td>
       </tr>
       <tr>
-        <td><strong>bool</strong></td>
+        <td><strong>boolean</strong></td>
         <td>Represents either True or False.</td>
         <td>True, False</td>
       </tr>
@@ -999,7 +1011,7 @@ h1 {
         <td>(10, 20, 30)</td>
       </tr>
       <tr>
-        <td><strong>dict</strong></td>
+        <td><strong>dictionery</strong></td>
         <td>Stores data in key-value pairs.</td>
         <td>{"name": "Victor"}</td>
       </tr>
@@ -1363,6 +1375,160 @@ h1 {
 }
 </style>
 
+
+---
+
+<div class="attempt-page">
+
+<h1>Attempt This!</h1>
+<p class="attempt-subtitle">Test your understanding of Python Variables and Data Types</p>
+
+<div class="attempt-grid">
+
+<div class="attempt-card">
+<h2>01. Identify the Error</h2>
+<p>What is wrong with this code? Identify and explain the error.</p>
+<div class="attempt-code">
+<div>name = "Musa"</div>
+<div>age = 20</div>
+<div>print(name + " is " + age + " years old")</div>
+</div>
+</div>
+
+<div class="attempt-card">
+<h2>02. Fix the Error</h2>
+<p>Correct the variable names so the code runs successfully.</p>
+<div class="attempt-code">
+<div>first_name = "Amina"</div>
+<div>last_name = "Bello"</div>
+<div>full_name = firstname + " " + lastname</div>
+<div>print(full_name)</div>
+</div>
+</div>
+
+<div class="attempt-card">
+<h2>03. Case Sensitivity</h2>
+<p>Is there a difference between Age, AGE and age? Fix the code so it prints 25 three times.</p>
+<div class="attempt-code">
+<div>age = 25</div>
+<div>print(Age)</div>
+<div>print(AGE)</div>
+<div>print(age)</div>
+</div>
+</div>
+
+<div class="attempt-card">
+<h2>04. Fix the Error</h2>
+<p>Fix the error without removing any variable.</p>
+<div class="attempt-code">
+<div>price = "5000"</div>
+<div>quantity = 3</div>
+<div>total = price * quantity</div>
+<div>print(total)</div>
+</div>
+</div>
+
+<div class="attempt-card attempt-wide">
+<h2>05. Practical Exercise: Python Data Types</h2>
+<p>Create a variable for each of the following 8 data types:</p>
+<div class="data-type-list">
+<span>int</span>
+<span>float</span>
+<span>str</span>
+<span>bool</span>
+<span>list</span>
+<span>tuple</span>
+<span>dict</span>
+<span>set</span>
+</div>
+<p>Print each variable's value and data type using <strong>print()</strong> and <strong>type()</strong>.</p>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+
+.attempt-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.attempt-page h1 {
+  color: #147DC1;
+  font-size: 25px;
+  margin: 0 0 3px;
+}
+
+.attempt-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+
+.attempt-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.attempt-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.attempt-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+
+.attempt-card p {
+  font-size: 9px;
+  line-height: 1.3;
+  margin: 3px 0;
+}
+
+.attempt-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.attempt-wide {
+  grid-column: 1 / -1;
+}
+
+.data-type-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 6px 0;
+}
+
+.data-type-list span {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid #38A9E8;
+  border-radius: 4px;
+  padding: 3px 7px;
+  font-family: monospace;
+  font-size: 10px;
+}
+</style>
+
+
 ---
 
 <div class="h-full flex items-center justify-center">
@@ -1700,5 +1866,148 @@ h1 {
   color: #BDE7FF;
 }
 </style>
+
+
+---
+
+<div class="h-full flex items-center justify-center">
+
+# Input and Output Statements
+
+</div>
+
+---
+
+<div class="io-page">
+<h1>Input and Output Statements</h1>
+<p class="io-subtitle">How Python receives information and displays results.</p>
+
+<div class="io-grid">
+
+<div class="io-card">
+<h2>01. Output Statement</h2>
+<p>The <strong>print()</strong> function displays information on the screen.</p>
+<div class="io-code">
+<div>name = "Victor"</div>
+<div>age = 25</div>
+<div>print(name)</div>
+<div>print(age)</div>
+</div>
+<div class="io-output">
+<strong>Output:</strong>
+<div>Victor</div>
+<div>25</div>
+</div>
+</div>
+
+<div class="io-card">
+<h2>02. Input Statement</h2>
+<p>The <strong>input()</strong> function allows a user to enter information.</p>
+<div class="io-code">
+<div>name = input("Enter your name: ")</div>
+<div>print("Hello", name)</div>
+</div>
+<div class="io-output">
+<strong>Example:</strong>
+<div>Enter your name: Victor</div>
+<div>Hello Victor</div>
+</div>
+</div>
+
+<div class="io-card">
+<h2>03. Receiving Numbers</h2>
+<p>The <strong>input()</strong> function returns text (string). Convert it when you need a number.</p>
+<div class="io-code">
+<div>age = int(input("Enter your age: "))</div>
+<div>print(age)</div>
+</div>
+<div class="io-output">
+<strong>Example:</strong>
+<div>Enter your age: 25</div>
+<div>25</div>
+</div>
+</div>
+
+<div class="io-card">
+<h2>04. Displaying Multiple Values</h2>
+<p>You can display multiple values using one <strong>print()</strong> statement.</p>
+<div class="io-code">
+<div>name = "Victor"</div>
+<div>age = 25</div>
+<div>print("Name:", name, "Age:", age)</div>
+</div>
+<div class="io-output">
+<strong>Output:</strong>
+<div>Name: Victor Age: 25</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.io-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.io-page h1 {
+  color: #147DC1;
+  font-size: 25px;
+  margin: 0 0 3px;
+}
+.io-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.io-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.io-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.io-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.io-card p {
+  font-size: 9px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+.io-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.io-output {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 9px;
+  line-height: 1.5;
+}
+.io-output strong {
+  color: #BDE7FF;
+}
+</style>
+
 
 
