@@ -60,6 +60,18 @@ title: Introduction to Data Analysis with Python
     <span>Input and Output Statements</span>
   </a>
 
+  <a href="/28" class="agenda-item">
+    <span class="number">09</span>
+    <span>String and String Method</span>
+  </a>
+
+  <a href="/35" class="agenda-item">
+    <span class="number">10</span>
+    <span>Lists</span>
+  </a>
+
+  
+
   
 
 </div>
@@ -2532,7 +2544,7 @@ h1 {
   box-sizing: border-box;
 }
 .concat-page h1 {
-  color: #147DC1;
+  color: #147DC1n;
   font-size: 24px;
   margin: 0 0 3px;
 }
@@ -2844,6 +2856,422 @@ h1 {
   font-family: sans-serif;
 }
 </style>
+
+
+---
+
+<div class="h-full flex items-center justify-center">
+
+# Python Lists
+
+</div>
+
+
+---
+
+<div class="list-page">
+<h1>Python Lists</h1>
+<p class="list-subtitle">Understanding, creating and accessing list elements.</p>
+
+<div class="list-grid">
+
+<div class="list-card">
+<h2>01. What is a List?</h2>
+<p>A list is an ordered collection of items that can store multiple values in a single variable. Lists are changeable and allow duplicate values.</p>
+<div class="list-code">
+<div>fruits = ["Apple", "Mango", "Orange"]</div>
+<div>numbers = [10, 20, 30, 40]</div>
+</div>
+</div>
+
+<div class="list-card">
+<h2>02. Creating a List</h2>
+<p>Lists are created using square brackets <strong>[ ]</strong>, with items separated by commas.</p>
+<div class="list-code">
+<div>names = ["Victor", "Musa", "Amina"]</div>
+<div>numbers = [10, 20, 30]</div>
+<div>mixed = ["Victor", 25, True]</div>
+<div>empty = []</div>
+<div>print(names)</div>
+</div>
+<div class="list-output">
+<strong>Output:</strong>
+<div>['Victor', 'Musa', 'Amina']</div>
+</div>
+</div>
+
+<div class="list-card list-wide">
+<h2>03. Accessing List Elements</h2>
+<p>Use index numbers to access individual items. Positive indexing starts at 0, while negative indexing starts at -1.</p>
+<div class="list-code">
+<div>fruits = ["Apple", "Mango", "Orange", "Banana"]</div>
+<div>print(fruits[0])</div>
+<div>print(fruits[2])</div>
+<div>print(fruits[-1])</div>
+<div>print(fruits[-2])</div>
+</div>
+<div class="list-output">
+<strong>Output:</strong>
+<div>Apple</div>
+<div>Orange</div>
+<div>Banana</div>
+<div>Orange</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.list-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.list-page h1 {
+  color: #147DC1;
+  font-size: 25px;
+  margin: 0 0 3px;
+}
+.list-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.list-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.list-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.list-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.list-card p {
+  font-size: 9px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+.list-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.list-output {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 9px;
+  line-height: 1.5;
+}
+.list-output strong {
+  color: #BDE7FF;
+}
+.list-wide {
+  grid-column: 1 / -1;
+}
+</style>
+
+
+---
+
+<div class="list-edit-page">
+<h1>Modifying Python Lists</h1>
+<p class="list-edit-subtitle">Learn how to update, add, remove and sort list elements.</p>
+
+<div class="list-edit-grid">
+
+<div class="list-edit-card">
+<h2>01. Modifying a List</h2>
+<p>Change an existing element by assigning a new value to its index.</p>
+<div class="list-edit-code">
+<div>fruits = ["Apple", "Mango", "Orange"]</div>
+<div>fruits[1] = "Pineapple"</div>
+<div>print(fruits)</div>
+</div>
+<div class="list-edit-output">
+<strong>Output:</strong>
+<div>['Apple', 'Pineapple', 'Orange']</div>
+</div>
+</div>
+
+<div class="list-edit-card">
+<h2>02. Adding to a List</h2>
+<p>Use <strong>append()</strong> to add one item, <strong>insert()</strong> to add at a specific position, and <strong>extend()</strong> to add multiple items.</p>
+<div class="list-edit-code">
+<div>fruits = ["Apple", "Mango"]</div>
+<div>fruits.append("Orange")</div>
+<div>fruits.insert(1, "Banana")</div>
+<div>fruits.extend(["Grape", "Pear"])</div>
+<div>print(fruits)</div>
+</div>
+<div class="list-edit-output">
+<strong>Output:</strong>
+<div>['Apple', 'Banana', 'Mango', 'Orange', 'Grape', 'Pear']</div>
+</div>
+</div>
+
+<div class="list-edit-card">
+<h2>03. Removing from a List</h2>
+<p>Use <strong>remove()</strong> to remove a value, <strong>pop()</strong> to remove an item by index (last item by default), and <strong>del</strong> to delete an item by index.</p>
+<div class="list-edit-code">
+<div>fruits = ["Apple", "Mango", "Orange", "Banana"]</div>
+<div>fruits.remove("Mango")</div>
+<div>fruits.pop()</div>
+<div>del fruits[0]</div>
+<div>print(fruits)</div>
+</div>
+<div class="list-edit-output">
+<strong>Output:</strong>
+<div>['Orange']</div>
+</div>
+</div>
+
+<div class="list-edit-card">
+<h2>04. Sorting a List</h2>
+<p>Use <strong>sort()</strong> to arrange list elements in ascending or descending order.</p>
+<div class="list-edit-code">
+<div>numbers = [40, 10, 30, 20]</div>
+<div>numbers.sort()</div>
+<div>print(numbers)</div>
+<div>numbers.sort(reverse=True)</div>
+<div>print(numbers)</div>
+</div>
+<div class="list-edit-output">
+<strong>Output:</strong>
+<div>[10, 20, 30, 40]</div>
+<div>[40, 30, 20, 10]</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.list-edit-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.list-edit-page h1 {
+  color: #147DC1;
+  font-size: 25px;
+  margin: 0 0 3px;
+}
+.list-edit-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.list-edit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.list-edit-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 7px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.list-edit-card h2 {
+  color: #BDE7FF;
+  font-size: 12px;
+  margin: 0 0 3px;
+}
+.list-edit-card p {
+  font-size: 9px;
+  line-height: 1.35;
+  margin: 3px 0;
+}
+.list-edit-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 8px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.list-edit-output {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.list-edit-output strong {
+  color: #BDE7FF;
+}
+</style>
+
+
+---
+
+<div class="list-method-page">
+<h1>Common Python List Methods</h1>
+<p class="list-method-subtitle">Useful built-in methods for working with Python lists.</p>
+
+<table class="list-method-table">
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+<th>Example</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>append()</code></td>
+<td>Adds an item to the end.</td>
+<td><code>[1, 2].append(3)</code></td>
+<td><code>[1, 2, 3]</code></td>
+</tr>
+<tr>
+<td><code>extend()</code></td>
+<td>Adds multiple items from an iterable.</td>
+<td><code>[1, 2].extend([3, 4])</code></td>
+<td><code>[1, 2, 3, 4]</code></td>
+</tr>
+<tr>
+<td><code>insert()</code></td>
+<td>Adds an item at a specified index.</td>
+<td><code>[1, 3].insert(1, 2)</code></td>
+<td><code>[1, 2, 3]</code></td>
+</tr>
+<tr>
+<td><code>remove()</code></td>
+<td>Removes the first matching value.</td>
+<td><code>[1, 2, 3].remove(2)</code></td>
+<td><code>[1, 3]</code></td>
+</tr>
+<tr>
+<td><code>pop()</code></td>
+<td>Removes and returns an item by index; last by default.</td>
+<td><code>[1, 2, 3].pop()</code></td>
+<td><code>3</code></td>
+</tr>
+<tr>
+<td><code>clear()</code></td>
+<td>Removes all items from the list.</td>
+<td><code>[1, 2].clear()</code></td>
+<td><code>[]</code></td>
+</tr>
+<tr>
+<td><code>index()</code></td>
+<td>Returns the index of the first matching value.</td>
+<td><code>[10, 20, 30].index(20)</code></td>
+<td><code>1</code></td>
+</tr>
+<tr>
+<td><code>count()</code></td>
+<td>Counts how many times a value appears.</td>
+<td><code>[1, 2, 2, 3].count(2)</code></td>
+<td><code>2</code></td>
+</tr>
+<tr>
+<td><code>sort()</code></td>
+<td>Sorts the list in ascending order by default.</td>
+<td><code>[3, 1, 2].sort()</code></td>
+<td><code>[1, 2, 3]</code></td>
+</tr>
+<tr>
+<td><code>reverse()</code></td>
+<td>Reverses the order of list items.</td>
+<td><code>[1, 2, 3].reverse()</code></td>
+<td><code>[3, 2, 1]</code></td>
+</tr>
+<tr>
+<td><code>copy()</code></td>
+<td>Returns a shallow copy of the list.</td>
+<td><code>[1, 2].copy()</code></td>
+<td><code>[1, 2]</code></td>
+</tr>
+</tbody>
+</table>
+<p class="list-method-note">Note: These methods modify the original list unless stated otherwise. <strong>index()</strong> returns a position, <strong>count()</strong> returns a number, and <strong>copy()</strong> creates a separate shallow copy.</p>
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.list-method-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.list-method-page h1 {
+  color: #38A9E8;
+  font-size: 24px;
+  margin: 0 0 3px;
+}
+.list-method-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.list-method-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background: #0D5D91;
+  font-size: 9px;
+}
+.list-method-table th,
+.list-method-table td {
+  border: 1px solid #38A9E8;
+  padding: 5px 6px;
+  text-align: left;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+}
+.list-method-table th {
+  background: #084B78;
+  color: #BDE7FF;
+  font-size: 9px;
+}
+.list-method-table th:nth-child(1) { width: 15%; }
+.list-method-table th:nth-child(2) { width: 35%; }
+.list-method-table th:nth-child(3) { width: 30%; }
+.list-method-table th:nth-child(4) { width: 20%; }
+.list-method-table code {
+  color: #38A9E8;
+  font-size: 8px;
+  white-space: normal;
+}
+.list-method-note {
+  font-size: 9px;
+  line-height: 1.4;
+  margin: 7px 0 0;
+}
+</style>
+
 
 
 
