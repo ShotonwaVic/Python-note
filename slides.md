@@ -55,18 +55,23 @@ title: Introduction to Data Analysis with Python
     <span>Python Operators</span>
   </a>
 
-  <a href="/26" class="agenda-item">
+  <a href="/29" class="agenda-item">
     <span class="number">08</span>
+    <span>Exercise</span>
+  </a>
+
+  <a href="/31" class="agenda-item">
+    <span class="number">09</span>
     <span>Input and Output Statements</span>
   </a>
 
-  <a href="/28" class="agenda-item">
-    <span class="number">09</span>
+  <a href="/33" class="agenda-item">
+    <span class="number">10</span>
     <span>String and String Method</span>
   </a>
 
-  <a href="/35" class="agenda-item">
-    <span class="number">10</span>
+  <a href="/40" class="agenda-item">
+    <span class="number">11</span>
     <span>Lists</span>
   </a>
 
@@ -1768,56 +1773,83 @@ h1 {
 
 ---
 
-<div class="operator-page">
+<div class="bitwise-page">
 
-<h1>Types of Python Operators (5–7)</h1>
+<h1>5. Understanding Bitwise AND (&amp;) and OR (|)</h1>
+<p class="bitwise-subtitle">Bitwise operators compare binary digits (bits) one position at a time.</p>
 
-<div class="operator-grid">
+<div class="bitwise-grid">
 
-<div class="operator-card">
-<h2>05. Bitwise Operators</h2>
-<p>Used to perform operations on the binary (bit) representation of integers.</p>
-<div class="operator-code">
-<div>&amp; &nbsp; AND &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5 &amp; 3 = 1</div>
-<div>| &nbsp; OR &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5 | 3 = 7</div>
-<div>^ &nbsp; XOR &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5 ^ 3 = 6</div>
-<div>~ &nbsp; NOT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ~5 = -6</div>
-<div>&lt;&lt; Left shift &nbsp; 5 &lt;&lt; 1 = 10</div>
-<div>&gt;&gt; Right shift  5 &gt;&gt; 1 = 2</div>
+<div class="bitwise-card">
+<h2>01. Bitwise AND (&amp;)</h2>
+<p>AND returns <strong>1 only when BOTH bits are 1</strong>. Otherwise, the result is 0.</p>
+
+<div class="bitwise-example">
+<div class="bitwise-label">Example: a = 5, b = 3</div>
+<div class="bitwise-binary">
+<div>5 in binary &nbsp;&nbsp; 1 &nbsp; 0 &nbsp; 1</div>
+<div>3 in binary &nbsp;&nbsp; 0 &nbsp; 1 &nbsp; 1</div>
+<div class="bitwise-line"></div>
+<div>AND (&amp;) &nbsp;&nbsp;&nbsp;&nbsp; 0 &nbsp; 0 &nbsp; 1</div>
 </div>
+<div class="bitwise-result">001 in binary = 1 in decimal</div>
+<div class="bitwise-code">
+<div>a = 5</div>
+<div>b = 3</div>
+<div>print(a &amp; b)</div>
 </div>
-
-<div class="operator-card">
-<h2>06. Membership Operators</h2>
-<p>Used to check whether a value exists in a sequence or collection.</p>
-<div class="operator-code">
-<div><strong>in</strong> &nbsp;&nbsp;&nbsp; Checks if a value exists.</div>
-<div><strong>not in</strong> Checks if a value does not exist.</div>
-<br>
-<div>"a" in "apple"</div>
-<div class="operator-output">Output: True</div>
-<br>
-<div>"z" not in "apple"</div>
-<div class="operator-output">Output: True</div>
-</div>
+<div class="bitwise-output">Output: 1</div>
 </div>
 
-<div class="operator-card">
-<h2>07. Identity Operators</h2>
-<p>Used to check whether two variables refer to the same object in memory.</p>
-<div class="operator-code">
-<div><strong>is</strong> &nbsp;&nbsp;&nbsp;&nbsp; Checks if objects are the same.</div>
-<div><strong>is not</strong> Checks if objects are different.</div>
-<div>x = [1, 2]</div>
-<div>y = x</div>
-<div>print(x is y)</div>
-<div class="operator-output">Output: True</div>
-<div>print(x is not y)</div>
-<div class="operator-output">Output: False</div>
+<div class="bitwise-rule">
+<strong>AND rule:</strong> 1 &amp; 1 = 1; all other combinations give 0.
 </div>
 </div>
 
+<div class="bitwise-card">
+<h2>02. Bitwise OR (|)</h2>
+<p>OR returns <strong>1 when AT LEAST ONE bit is 1</strong>. It returns 0 only when both bits are 0.</p>
+
+<div class="bitwise-example">
+<div class="bitwise-label">Example: a = 5, b = 3</div>
+<div class="bitwise-binary">
+<div>5 in binary &nbsp;&nbsp; 1 &nbsp; 0 &nbsp; 1</div>
+<div>3 in binary &nbsp;&nbsp; 0 &nbsp; 1 &nbsp; 1</div>
+<div class="bitwise-line"></div>
+<div>OR (|) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 &nbsp; 1 &nbsp; 1</div>
 </div>
+<div class="bitwise-result">111 in binary = 7 in decimal</div>
+<div class="bitwise-code">
+<div>a = 5</div>
+<div>b = 3</div>
+<div>print(a | b)</div>
+</div>
+<div class="bitwise-output">Output: 7</div>
+</div>
+
+<div class="bitwise-rule">
+<strong>OR rule:</strong> 0 | 0 = 0; all other combinations give 1.
+</div>
+</div>
+
+</div>
+
+<div class="bitwise-bottom">
+<h2>Truth Table: AND and OR</h2>
+<table class="bitwise-table">
+<thead>
+<tr><th>A</th><th>B</th><th>A &amp; B</th><th>A | B</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+</tbody>
+</table>
+<p class="bitwise-note">AND: both bits must be 1. OR: at least one bit must be 1.</p>
+</div>
+
 </div>
 
 <style>
@@ -1825,25 +1857,25 @@ h1 {
   background: #147DC1 !important;
   color: white !important;
 }
-
-.operator-page {
+.bitwise-page {
   width: 100%;
   box-sizing: border-box;
 }
-
-.operator-page h1 {
-  color: #147DC1;
+.bitwise-page h1 {
+  color: #0D5D91;
   font-size: 23px;
+  margin: 0 0 3px;
+}
+.bitwise-subtitle {
+  font-size: 10px;
   margin: 0 0 8px;
 }
-
-.operator-grid {
+.bitwise-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px;
 }
-
-.operator-card {
+.bitwise-card {
   background: #0D5D91;
   border: 1px solid #38A9E8;
   border-radius: 6px;
@@ -1851,31 +1883,860 @@ h1 {
   min-width: 0;
   box-sizing: border-box;
 }
-
-.operator-card h2 {
+.bitwise-card h2 {
   color: #BDE7FF;
   font-size: 14px;
-  margin: 0 0 5px;
+  margin: 0 0 4px;
 }
-
-.operator-card p {
-  font-size: 11px;
+.bitwise-card p {
+  font-size: 10px;
   line-height: 1.4;
   margin: 3px 0 6px;
 }
-
-.operator-code {
-  background: rgba(0,0,0,0.2);
-  border-radius: 4px;
+.bitwise-example {
+  background: rgba(0,0,0,0.17);
+  border-radius: 5px;
   padding: 7px;
+}
+.bitwise-label {
+  color: #BDE7FF;
+  font-size: 10px;
+  margin-bottom: 5px;
+}
+.bitwise-binary {
   font-family: monospace;
   font-size: 10px;
-  line-height: 1.6;
+  line-height: 1.8;
+}
+.bitwise-line {
+  border-top: 1px solid #BDE7FF;
+  margin: 3px 0;
+}
+.bitwise-result {
+  color: #BDE7FF;
+  font-size: 10px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+.bitwise-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.bitwise-output {
+  font-size: 10px;
+  color: #BDE7FF;
+  margin-top: 4px;
+}
+.bitwise-rule {
+  font-size: 9px;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+.bitwise-bottom {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 5px;
+  padding: 4px 6px;
+  margin-top: 5px;
+}
+.bitwise-bottom h2 {
+  color: #BDE7FF;
+  font-size: 10px;
+  margin: 0 0 3px;
+}
+.bitwise-table {
+  width: 65%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 8px;
+  text-align: center;
+}
+.bitwise-table th,
+.bitwise-table td {
+  border: 1px solid #38A9E8;
+  padding: 2px;
+  line-height: 1.1;
+}
+.bitwise-table th {
+  color: #BDE7FF;
+  background: #084B78;
+}
+.bitwise-note {
+  font-size: 8px;
+  margin: 3px 0 0;
+  text-align: center;
+}
+</style>
+
+
+---
+
+<div class="xor-page">
+
+<h1>Understanding Bitwise XOR (^) and NOT (~)</h1>
+<p class="xor-subtitle">XOR compares two bits, while NOT reverses every bit.</p>
+
+<div class="xor-grid">
+
+<div class="xor-card">
+<h2>03. Bitwise XOR (^)</h2>
+<p>XOR returns <strong>1 when the two bits are DIFFERENT</strong>. If they are the same, it returns 0.</p>
+
+<div class="xor-example">
+<div class="xor-label">Example: a = 5, b = 3</div>
+<div class="xor-binary">
+<div>5 in binary &nbsp;&nbsp; 1 &nbsp; 0 &nbsp; 1</div>
+<div>3 in binary &nbsp;&nbsp; 0 &nbsp; 1 &nbsp; 1</div>
+<div class="xor-line"></div>
+<div>XOR (^) &nbsp;&nbsp;&nbsp;&nbsp; 1 &nbsp; 1 &nbsp; 0</div>
+</div>
+<div class="xor-result">110 in binary = 6 in decimal</div>
+<div class="xor-code">
+<div>a = 5</div>
+<div>b = 3</div>
+<div>print(a ^ b)</div>
+</div>
+<div class="xor-output">Output: 6</div>
+</div>
+
+<div class="xor-rule">
+<strong>XOR rule:</strong> Different bits give 1; identical bits give 0.
+</div>
+</div>
+
+<div class="xor-card">
+<h2>04. Bitwise NOT (~)</h2>
+<p>NOT reverses every bit: <strong>1 becomes 0</strong>, and <strong>0 becomes 1</strong>.</p>
+
+<div class="xor-example">
+<div class="xor-label">Example: a = 5</div>
+<div class="xor-binary">
+<div>5 in binary &nbsp;&nbsp; 0 &nbsp; 0 &nbsp; 0 &nbsp; 0 &nbsp; 0 &nbsp; 1 &nbsp; 0 &nbsp; 1</div>
+<div class="xor-line"></div>
+<div>NOT (~) &nbsp;&nbsp;&nbsp;&nbsp; 1 &nbsp; 1 &nbsp; 1 &nbsp; 1 &nbsp; 1 &nbsp; 0 &nbsp; 1 &nbsp; 0</div>
+</div>
+<div class="xor-result">~5 = -6 in decimal</div>
+<div class="xor-code">
+<div>a = 5</div>
+<div>print(~a)</div>
+</div>
+<div class="xor-output">Output: -6</div>
+</div>
+
+<div class="xor-rule">
+<strong>NOT rule:</strong> Every bit is flipped. Python uses signed integer representation, so ~5 = -(5 + 1) = -6.
+</div>
+</div>
+
+</div>
+
+<div class="xor-bottom">
+<h2>Truth Table: XOR and NOT</h2>
+<table class="xor-table">
+<thead>
+<tr><th>A</th><th>B</th><th>A ^ B</th><th>~A</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+</tbody>
+</table>
+<p class="xor-note">XOR: different bits produce 1. NOT: reverses each individual bit.</p>
+</div>
+
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.xor-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.xor-page h1 {
+  color: #0D5D91;
+  font-size: 23px;
+  margin: 0 0 3px;
+}
+.xor-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.xor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.xor-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 8px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.xor-card h2 {
+  color: #BDE7FF;
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+.xor-card p {
+  font-size: 10px;
+  line-height: 1.4;
+  margin: 3px 0 6px;
+}
+.xor-example {
+  background: rgba(0,0,0,0.17);
+  border-radius: 5px;
+  padding: 7px;
+}
+.xor-label {
+  color: #BDE7FF;
+  font-size: 10px;
+  margin-bottom: 5px;
+}
+.xor-binary {
+  font-family: monospace;
+  font-size: 9px;
+  line-height: 1.8;
   overflow-wrap: anywhere;
 }
-
-.operator-output {
+.xor-line {
+  border-top: 1px solid #BDE7FF;
+  margin: 3px 0;
+}
+.xor-result {
   color: #BDE7FF;
+  font-size: 10px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+.xor-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.xor-output {
+  font-size: 10px;
+  color: #BDE7FF;
+  margin-top: 4px;
+}
+.xor-rule {
+  font-size: 9px;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+.xor-bottom {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 5px;
+  padding: 4px 6px;
+  margin-top: 5px;
+}
+.xor-bottom h2 {
+  color: #BDE7FF;
+  font-size: 10px;
+  margin: 0 0 3px;
+}
+.xor-table {
+  width: 65%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 8px;
+  text-align: center;
+}
+.xor-table th,
+.xor-table td {
+  border: 1px solid #38A9E8;
+  padding: 2px;
+  line-height: 1.1;
+}
+.xor-table th {
+  color: #BDE7FF;
+  background: #084B78;
+}
+.xor-note {
+  font-size: 8px;
+  margin: 3px 0 0;
+  text-align: center;
+}
+</style>
+
+
+---
+
+<div class="shift-page">
+
+<h1>Understanding Bitwise Shift Operators</h1>
+<p class="shift-subtitle">Shift operators move the bits of a number to the left or right.</p>
+
+<div class="shift-grid">
+
+<div class="shift-card">
+<h2>05. Left Shift (&lt;&lt;)</h2>
+<p>Moves all bits to the left. Empty positions on the right are filled with zeros.</p>
+
+<div class="shift-example">
+<div class="shift-label">Example: a = 5</div>
+<div class="shift-binary">
+<div>Original: &nbsp;&nbsp; 0 &nbsp; 1 &nbsp; 0 &nbsp; 1</div>
+<div>Shift left: 1 &nbsp; 0 &nbsp; 1 &nbsp; 0 &nbsp; 0</div>
+</div>
+<div class="shift-explain">
+<strong>Step-by-step:</strong>
+<div>5 in binary = 101</div>
+<div>5 &lt;&lt; 1 = 1010</div>
+<div>1010 in decimal = 10</div>
+</div>
+<div class="shift-code">
+<div>a = 5</div>
+<div>print(a &lt;&lt; 1)</div>
+</div>
+<div class="shift-output">Output: 10</div>
+</div>
+
+<div class="shift-rule">
+<strong>Remember:</strong> Shifting left by 1 position multiplies a positive integer by 2.
+</div>
+</div>
+
+<div class="shift-card">
+<h2>06. Right Shift (&gt;&gt;)</h2>
+<p>Moves all bits to the right. Bits that move beyond the right end are discarded.</p>
+
+<div class="shift-example">
+<div class="shift-label">Example: a = 5</div>
+<div class="shift-binary">
+<div>Original: &nbsp;&nbsp; 0 &nbsp; 1 &nbsp; 0 &nbsp; 1</div>
+<div>Shift right: 0 &nbsp; 0 &nbsp; 1 &nbsp; 0</div>
+</div>
+<div class="shift-explain">
+<strong>Step-by-step:</strong>
+<div>5 in binary = 101</div>
+<div>5 &gt;&gt; 1 = 10</div>
+<div>10 in decimal = 2</div>
+</div>
+<div class="shift-code">
+<div>a = 5</div>
+<div>print(a &gt;&gt; 1)</div>
+</div>
+<div class="shift-output">Output: 2</div>
+</div>
+
+<div class="shift-rule">
+<strong>Remember:</strong> Shifting a positive integer right by 1 position is like dividing by 2 and taking the whole-number result.
+</div>
+</div>
+
+</div>
+
+<div class="shift-bottom">
+<h2>Compare the Two Operators</h2>
+<table class="shift-table">
+<thead>
+<tr><th>Operation</th><th>Binary Result</th><th>Decimal Result</th><th>Effect</th></tr>
+</thead>
+<tbody>
+<tr><td>5 &lt;&lt; 1</td><td>1010</td><td>10</td><td>Multiply by 2</td></tr>
+<tr><td>5 &lt;&lt; 2</td><td>10100</td><td>20</td><td>Multiply by 4</td></tr>
+<tr><td>5 &gt;&gt; 1</td><td>10</td><td>2</td><td>Divide by 2</td></tr>
+<tr><td>5 &gt;&gt; 2</td><td>1</td><td>1</td><td>Divide by 4</td></tr>
+</tbody>
+</table>
+<p class="shift-note">The number after the operator tells Python how many positions to shift.</p>
+</div>
+
+</div>
+
+<style>
+.slidev-page {
+  background: #147DC1 !important;
+  color: white !important;
+}
+.shift-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+.shift-page h1 {
+  color: #147DC1;
+  font-size: 23px;
+  margin: 0 0 3px;
+}
+.shift-subtitle {
+  font-size: 10px;
+  margin: 0 0 8px;
+}
+.shift-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.shift-card {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 6px;
+  padding: 8px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.shift-card h2 {
+  color: #BDE7FF;
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+.shift-card p {
+  font-size: 10px;
+  line-height: 1.4;
+  margin: 3px 0 6px;
+}
+.shift-example {
+  background: rgba(0,0,0,0.17);
+  border-radius: 5px;
+  padding: 7px;
+}
+.shift-label {
+  color: #BDE7FF;
+  font-size: 10px;
+  margin-bottom: 5px;
+}
+.shift-binary {
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.8;
+  white-space: nowrap;
+}
+.shift-explain {
+  font-size: 9px;
+  line-height: 1.5;
+  margin-top: 5px;
+}
+.shift-explain strong {
+  color: #BDE7FF;
+}
+.shift-code {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+  padding: 5px;
+  margin-top: 5px;
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.shift-output {
+  font-size: 10px;
+  color: #BDE7FF;
+  margin-top: 4px;
+}
+.shift-rule {
+  font-size: 9px;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+.shift-bottom {
+  background: #0D5D91;
+  border: 1px solid #38A9E8;
+  border-radius: 5px;
+  padding: 5px 6px;
+  margin-top: 6px;
+}
+.shift-bottom h2 {
+  color: #BDE7FF;
+  font-size: 10px;
+  margin: 0 0 4px;
+}
+.shift-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8px;
+  text-align: center;
+}
+.shift-table th,
+.shift-table td {
+  border: 1px solid #38A9E8;
+  padding: 3px;
+  line-height: 1.2;
+}
+.shift-table th {
+  color: #BDE7FF;
+  background: #084B78;
+}
+.shift-note {
+  font-size: 8px;
+  margin: 4px 0 0;
+  text-align: center;
+}
+</style>
+
+
+
+---
+
+<div class="operator-page">
+<h1>Types of Python Operators (6–7)</h1>
+<p class="operator-subtitle">Membership and Identity Operators</p>
+
+<div class="operator-card">
+<h2>06. Membership Operators</h2>
+<p>Used to check whether a value exists in a sequence, such as a string, list or tuple.</p>
+<table class="operator-table">
+<tr><th>Operator</th><th>Description</th><th>Example</th><th>Output</th></tr>
+<tr><td><code>in</code></td><td>Returns True if a value exists.</td><td><code>"Apple" in fruits</code></td><td>True</td></tr>
+<tr><td><code>not in</code></td><td>Returns True if a value does not exist.</td><td><code>"Mango" not in fruits</code></td><td>True</td></tr>
+</table>
+<div class="operator-code">
+fruits = ["Apple", "Orange", "Banana"]<br>
+print("Apple" in fruits)<br>
+print("Mango" not in fruits)
+</div>
+</div>
+
+<div class="operator-card">
+<h2>07. Identity Operators</h2>
+<p>Used to check whether two variables refer to the same object in memory.</p>
+<table class="operator-table">
+<tr><th>Operator</th><th>Description</th><th>Example</th><th>Output</th></tr>
+<tr><td><code>is</code></td><td>Returns True if both variables refer to the same object.</td><td><code>a is b</code></td><td>True</td></tr>
+<tr><td><code>is not</code></td><td>Returns True if both variables refer to different objects.</td><td><code>a is not c</code></td><td>True</td></tr>
+</table>
+<div class="operator-code">
+a = [1, 2, 3]<br>
+b = a<br>
+c = [1, 2, 3]<br>
+print(a is b)<br>
+print(a is not c)
+</div>
+</div>
+
+<div class="operator-note">
+<strong>Remember:</strong> Membership checks whether a value exists. Identity checks whether two variables refer to the same object.
+</div>
+</div>
+
+<style>
+.operator-page {
+background: #0D5D91;
+color: #000;
+height: 100%;
+padding: 10px 20px;
+box-sizing: border-box;
+border-radius: 12px;
+}
+.operator-page h1 {
+text-align: center;
+font-size: 24px;
+margin: 0;
+color: #fff;
+}
+.operator-subtitle {
+text-align: center;
+font-size: 10px;
+color: #BDE7FF;
+margin: 2px 0 7px;
+}
+.operator-card {
+background: #147DC1;
+border: 1px solid #38A9E8;
+border-radius: 8px;
+padding: 6px 9px;
+margin-bottom: 5px;
+}
+.operator-card h2 {
+font-size: 15px;
+color: #fff;
+margin: 0 0 2px;
+}
+.operator-card p {
+font-size: 10px;
+margin: 0 0 4px;
+}
+.operator-table {
+width: 100%;
+border-collapse: collapse;
+font-size: 9px;
+text-align: left;
+}
+.operator-table th {
+background: #0D5D91;
+color: #fff;
+}
+.operator-table th,
+.operator-table td {
+border: 1px solid #72BDE9;
+padding: 2px 4px;
+line-height: 1.2;
+}
+.operator-table td {
+background: #176DA6;
+}
+.operator-table code {
+color: #000;
+font-size: 9px;
+}
+.operator-code {
+background: #0D5D91;
+padding: 4px 7px;
+border-radius: 5px;
+margin-top: 4px;
+font-family: monospace;
+font-size: 9px;
+line-height: 1.3;
+}
+.operator-note {
+border-left: 3px solid #38A9E8;
+background: #0D5D91;
+padding: 5px 7px;
+font-size: 9px;
+border-radius: 4px;
+margin-top: 3px;
+}
+.operator-note strong {
+color: #000;
+}
+</style>
+
+
+---
+
+<div class="assignment-page">
+<h1>Python Operators — Exercise</h1>
+<p class="assignment-subtitle">Predict the output and explain your answers.</p>
+
+<div class="assignment-instruction">
+<strong>Instructions:</strong> Study each code snippet and determine its output manually.
+</div>
+
+<div class="assignment-section">
+<h2>01. Predict the Output</h2>
+
+<div class="question">
+<strong>1.</strong> What will be the output?
+<div class="question-code">
+a = 15<br>
+b = 4<br>
+print(a // b + a % b * 2)
+</div>
+</div>
+
+<div class="question">
+<strong>2.</strong> What will be the output? Explain the order of evaluation.
+<div class="question-code">
+x = 10<br>
+y = 5<br>
+print(x > y and x % y == 0 or y == 10)
+</div>
+</div>
+
+<div class="question">
+<strong>3.</strong> Determine the output of the bitwise operations.
+<div class="question-code">
+a = 6<br>
+b = 3<br>
+print(a &amp; b, a | b, a ^ b)
+</div>
+</div>
+
+<div class="question">
+<strong>4.</strong> What will be the output? Explain how the values change.
+<div class="question-code">
+x = 12<br>
+print(x &lt;&lt; 2)<br>
+print(x &gt;&gt; 1)
+</div>
+</div>
+</div>
+
+<div class="assignment-footer">
+<strong>Challenge:</strong> Solve all four questions before running the code in Python.
+</div>
+</div>
+
+<style>
+.assignment-page {
+background: #0D5D91;
+color: white;
+height: 100%;
+padding: 9px 18px;
+box-sizing: border-box;
+border-radius: 12px;
+}
+.assignment-page h1 {
+text-align: center;
+font-size: 21px;
+margin: 0;
+color: white;
+}
+.assignment-subtitle {
+text-align: center;
+color: #BDE7FF;
+font-size: 9px;
+margin: 2px 0 6px;
+}
+.assignment-instruction {
+background: #147DC1;
+border-left: 3px solid #38A9E8;
+padding: 5px 8px;
+margin-bottom: 6px;
+font-size: 9px;
+}
+.assignment-section {
+background: #147DC1;
+border: 1px solid #38A9E8;
+border-radius: 7px;
+padding: 7px 10px;
+margin-bottom: 6px;
+}
+.assignment-section h2 {
+font-size: 14px;
+color: #BDE7FF;
+margin: 0 0 3px;
+}
+.question {
+font-size: 9px;
+line-height: 1.3;
+margin: 5px 0 7px;
+}
+.question-code {
+background: #0D5D91;
+padding: 4px 8px;
+border-radius: 5px;
+font-family: monospace;
+font-size: 9px;
+line-height: 1.3;
+margin-top: 3px;
+}
+.assignment-footer {
+background: #0D5D91;
+border-left: 3px solid #38A9E8;
+padding: 6px 8px;
+font-size: 9px;
+border-radius: 4px;
+}
+.assignment-footer strong {
+color: #BDE7FF;
+}
+</style>
+
+
+---
+
+<div class="assignment-page">
+<h1>Python Operators — Exercise</h1>
+<p class="assignment-subtitle">Explain your reasoning and solve practical coding challenges.</p>
+
+<div class="assignment-grid">
+<div class="assignment-column">
+<div class="assignment-section">
+<h2>02. Explain Your Reasoning</h2>
+<div class="question"><strong>5.</strong> What is the difference between <code>==</code> and <code>is</code>? Give an example where they produce different results.</div>
+<div class="question"><strong>6.</strong> Explain why <code>not True or False and True</code> evaluates to <code>False</code>. Consider operator precedence.</div>
+<div class="question"><strong>7.</strong> What is the difference between the bitwise operator <code>&amp;</code> and the logical operator <code>and</code>?</div>
+</div>
+
+<div class="assignment-section">
+<h2>03. Practical Coding Challenges</h2>
+<div class="question"><strong>1.</strong> Given <code>numbers = [10, 20, 30, 40, 50]</code>, check whether 30 exists and 60 does not exist in the list.</div>
+<div class="question"><strong>2.</strong> Create two variables that reference the same list and a third variable containing an identical list. Use <code>is</code> and <code>==</code> to demonstrate the difference.</div>
+</div>
+</div>
+
+<div class="assignment-column">
+<div class="assignment-section">
+<h2>04. Challenge Questions</h2>
+<div class="question"><strong>12.</strong> Without using multiplication (<code>*</code>), use a bitwise operator to multiply 7 by 8.</div>
+<div class="question"><strong>13.</strong> What will this code print? Explain why.
+<div class="question-code">a = 5<br>b = 2<br>c = 3<br>print(a + b * c ** 2 // 2)</div>
+</div>
+<div class="question"><strong>14.</strong> Write a single condition using logical operators to check whether a student's score is at least 70 but below 90, and the student has completed all assignments.</div>
+</div>
+</div>
+</div>
+
+<div class="assignment-footer">
+<strong>Instructions:</strong> Write your answers in Python and explain the logic behind each solution.
+</div>
+</div>
+
+<style>
+.assignment-page {
+background: #0D5D91;
+color: white;
+height: 100%;
+padding: 9px 15px;
+box-sizing: border-box;
+border-radius: 12px;
+}
+.assignment-page h1 {
+text-align: center;
+font-size: 21px;
+margin: 0;
+color: white;
+}
+.assignment-subtitle {
+text-align: center;
+color: #BDE7FF;
+font-size: 9px;
+margin: 2px 0 7px;
+}
+.assignment-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 8px;
+align-items: start;
+}
+.assignment-column {
+min-width: 0;
+}
+.assignment-section {
+background: #147DC1;
+border: 1px solid #38A9E8;
+border-radius: 7px;
+padding: 7px 9px;
+margin-bottom: 7px;
+}
+.assignment-section h2 {
+font-size: 13px;
+color: #BDE7FF;
+margin: 0 0 5px;
+}
+.question {
+font-size: 9px;
+line-height: 1.35;
+margin: 6px 0 8px;
+}
+.question code {
+color: #10a0f3;
+font-size: 9px;
+}
+.question-code {
+background: #0D5D91;
+padding: 5px 7px;
+border-radius: 4px;
+font-family: monospace;
+font-size: 9px;
+line-height: 1.35;
+margin-top: 4px;
+}
+.assignment-footer {
+background: #0D5D91;
+border-left: 3px solid #38A9E8;
+padding: 6px 8px;
+font-size: 9px;
+border-radius: 4px;
+margin-top: 2px;
+}
+.assignment-footer strong {
+color: #BDE7FF;
 }
 </style>
 
@@ -3273,8 +4134,11 @@ h1 {
 </style>
 
 
+---
 
+<div class="h-full flex items-center justify-center">
 
+# Python Tuples
 
-
+</div>
 
